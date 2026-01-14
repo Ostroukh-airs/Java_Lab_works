@@ -1,0 +1,23 @@
+public class Lab2_16_1 {
+    public static void main(String[] args) {
+
+        int n = args.length;
+        double[] x = new double[n];
+
+        for (int i = 0; i < n; i++) {
+            x[i] = Double.parseDouble(args[i]);
+        }
+
+        double min = x[0];
+        for (int i = 1; i < n; i++) {
+            if (x[i] < min) {
+                min = x[i];
+            }
+        }
+
+        for (int i = 0; i < n; i++) {
+            x[i] = x[i] * min;
+            System.out.print(x[i] + " ");
+        }
+    }
+}
